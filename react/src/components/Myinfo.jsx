@@ -1,131 +1,207 @@
-import { user } from "../data/product";
+import React from "react";
 
 const Myinfo = () => {
+  const markets = [
+    {
+      name: "Bitcoin",
+      symbol: "BTC",
+      price: "$94,250.00",
+      change: "+3.42%",
+      positive: true,
+    },
+    {
+      name: "Ethereum",
+      symbol: "ETH",
+      price: "$3,410.50",
+      change: "+1.85%",
+      positive: true,
+    },
+    {
+      name: "Solana",
+      symbol: "SOL",
+      price: "$215.80",
+      change: "+6.14%",
+      positive: true,
+    },
+    {
+      name: "Ripple",
+      symbol: "XRP",
+      price: "$1.42",
+      change: "-0.92%",
+      positive: false,
+    },
+  ];
+
+  const features = [
+    {
+      title: "Zero-Latency Execution",
+      description:
+        "Institutional-grade matching engine capable of processing 1.4 million orders per second without slippage.",
+    },
+    {
+      title: "Multi-Layer Cold Storage",
+      description:
+        "98% of user digital assets are held in air-gapped, multi-signature cold wallets with 24/7 real-time auditing.",
+    },
+    {
+      title: "Deep Global Liquidity",
+      description:
+        "Access tight spreads and deep order books across 150+ spot and perpetual futures pairs.",
+    },
+  ];
+
   return (
-    <div>
-      <h1>Home</h1>
-      <p>
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque,
-        dolore, velit ex, quasi esse dolorum itaque optio quibusdam consequuntur
-        odio ea reiciendis animi tempora architecto ad neque inventore. Totam
-        adipisci voluptate facilis commodi animi quam laborum quo debitis
-        reiciendis illo, cum vel ut, cupiditate quaerat non tempore nesciunt
-        excepturi dolorem maiores id consequatur! A perferendis minus odit
-        praesentium, totam adipisci doloribus beatae vel, voluptatum natus enim.
-        Eum rem minus illo quibusdam quia dignissimos, accusamus ipsum vitae.
-        Non impedit eligendi architecto minus quos hic iste dicta ratione quasi
-        dolor, aliquam, nesciunt asperiores eveniet officia, magni ab et dolores
-        labore corporis aut! Lorem ipsum dolor sit amet consectetur adipisicing
-        elit. Architecto numquam unde reiciendis reprehenderit cupiditate ipsum
-        provident voluptatum, perspiciatis quos debitis, et earum eveniet. Qui
-        inventore dolor eum porro consectetur dicta ipsam, quibusdam, quaerat
-        accusantium quia obcaecati? Aut voluptatibus pariatur commodi ipsam
-        inventore provident quod. Incidunt rem nulla optio quae earum minus
-        quaerat dolores sint hic ab placeat officiis asperiores quam, nesciunt
-        in sit debitis officia libero! Vero id distinctio incidunt, explicabo
-        reprehenderit temporibus, aspernatur culpa vitae voluptatum quam
-        expedita. At quos esse, harum perferendis vel labore blanditiis
-        accusamus qui commodi consequatur, repellendus ab. Labore non nostrum
-        voluptatum doloremque ipsam totam, neque quos molestiae similique quod
-        ducimus atque facilis voluptatem officia odio. Quidem, nemo similique
-        ducimus deserunt tenetur maiores. Exercitationem veniam dolore ad?
-        Officiis, nobis? Sed accusamus excepturi animi aliquam nemo quis ratione
-        non autem voluptate et dignissimos esse exercitationem cumque pariatur
-        voluptatum error, nostrum voluptatibus, officia ipsum? Sint aliquam
-        blanditiis esse, praesentium soluta exercitationem velit accusantium
-        tempore ea nesciunt modi nobis vitae, non ab nemo error ad culpa eius
-        iusto accusamus, numquam doloribus. Repudiandae, animi harum laborum
-        dignissimos dolorem labore ex aliquam reiciendis numquam. Labore
-        architecto, rerum quo molestias et mollitia enim maxime. Nesciunt eos
-        maxime molestias, ex quos recusandae asperiores sunt in! Maiores
-        voluptatum, quia, recusandae saepe, eum sint magni earum adipisci ipsam
-        sequi qui dolores a placeat corporis quibusdam sunt voluptates at. Esse
-        quas, qui quos asperiores itaque laboriosam aut. Ut atque praesentium
-        ipsa beatae quisquam ratione tempore, quibusdam enim cumque, totam
-        nostrum dicta asperiores saepe! Deleniti nulla provident dolorum,
-        placeat doloremque pariatur in rerum voluptate aut voluptatum, et
-        debitis quia numquam dolorem repudiandae maiores? Repudiandae, doloribus
-        numquam, autem placeat ullam magni accusantium possimus magnam
-        laudantium nobis, quo quisquam iusto veniam quam odio cum corporis
-        nostrum molestiae exercitationem fugit ratione. Eum molestiae blanditiis
-        amet, quaerat, omnis magni quae sit, libero assumenda pariatur molestias
-        hic tempora. Adipisci quisquam excepturi eligendi unde cupiditate
-        exercitationem voluptatibus, iste animi harum suscipit sit quia
-        architecto, earum id soluta et quo, neque atque nulla quod! Commodi
-        reiciendis atque veniam, voluptates, optio facere quos fugiat nulla
-        beatae repellendus impedit quibusdam delectus vero corrupti quam illo!
-        Doloremque quia dolore nobis soluta laboriosam reprehenderit tenetur nam
-        eligendi perspiciatis incidunt rerum laborum facere voluptatum vitae
-        pariatur inventore temporibus, corrupti dolores consequatur possimus?
-        Delectus labore laudantium, nobis dolorem magnam quam ex suscipit, id
-        nam animi eius. Iusto deleniti quasi fugiat consequuntur voluptate
-        laboriosam magnam dignissimos expedita reiciendis veritatis quo atque
-        quis, minus qui sint omnis provident ut perspiciatis! Saepe sapiente
-        corrupti impedit eaque consectetur, in quod nobis mollitia vel. Facere
-        odit voluptas velit laboriosam, incidunt fuga molestias! Ad iure quo
-        assumenda velit delectus, illum cupiditate, natus adipisci soluta
-        voluptatum perspiciatis explicabo dicta dolorum earum? Quaerat inventore
-        ipsa dignissimos quod, dolore ea numquam sapiente neque qui, delectus
-        accusantium aut obcaecati voluptas in assumenda tempore sunt mollitia a
-        quae sint deserunt laborum molestias tempora? Ut voluptas blanditiis
-        consequatur aut, dolore veritatis iste facere facilis explicabo error
-        excepturi illum deserunt aliquam, amet molestias doloribus, in velit
-        commodi? Cumque, veritatis. Explicabo iure, accusantium molestiae
-        ducimus dolorem, aliquam doloremque ipsam nemo, fuga dignissimos aliquid
-        voluptatum! Rem possimus totam dolores enim reprehenderit nihil aut ut
-        deleniti est ullam asperiores veniam, ea consectetur officiis eaque
-        repellat beatae voluptate doloribus! Dicta voluptates accusantium
-        exercitationem! Provident tempore veniam culpa cupiditate, porro quia
-        accusamus? Nemo ducimus fuga, quisquam impedit sed temporibus, labore
-        quibusdam laboriosam sequi rem tenetur autem doloremque sint! Fuga optio
-        voluptates iste aspernatur odit fugit laudantium eaque! Delectus animi
-        vel laudantium labore voluptate in dolore, dolorem, praesentium sequi
-        alias impedit, nihil libero magni sunt debitis nostrum molestiae nulla
-        veritatis quasi voluptates adipisci. Ullam, quae ipsa tempore, minus
-        dicta esse veniam ducimus expedita officia vero cumque reprehenderit aut
-        at veritatis, neque doloremque maxime. Nihil sapiente similique delectus
-        blanditiis cum, quibusdam neque doloremque veniam cupiditate dolorum
-        inventore commodi molestias natus hic maiores, pariatur reiciendis
-        consequuntur iste enim mollitia maxime suscipit atque recusandae
-        corrupti! Eveniet neque, laboriosam magnam veniam odit inventore illum
-        alias ratione eaque ab aliquid obcaecati ullam repellendus illo! Odit
-        vero ullam sapiente magni laboriosam minima, in velit. A ea quos magnam
-        sapiente voluptatem natus praesentium commodi, consectetur dolorum
-        veritatis accusantium ex nisi vero fugiat aut cupiditate quia porro
-        illum repellat, voluptatum ipsam doloribus. Ullam id odio deserunt atque
-        magnam maiores totam similique libero dolorem possimus cum, quo quas
-        commodi? Voluptates officia expedita quis laboriosam. A maiores, neque
-        tenetur accusantium, quia temporibus dignissimos consequuntur ipsam
-        doloremque laborum, aliquam incidunt ea consequatur. Fuga, ipsa corrupti
-        at laboriosam natus dolore sed omnis saepe nam, excepturi quis, et in.
-        Commodi odit harum, reprehenderit nihil accusantium, vel, distinctio ad
-        tempora ab magnam maiores sequi sapiente quis accusamus nobis odio
-        explicabo sit aliquam quibusdam cum eveniet porro ipsam laudantium!
-        Temporibus, inventore dolor laboriosam itaque quo culpa dolores qui iure
-        at nobis nihil eos et possimus sed! Tempora non, consequuntur nobis
-        officia voluptate soluta ad voluptas unde minus rem, repellat vitae
-        dolor neque provident reprehenderit cupiditate maiores excepturi at
-        illum odio iusto sunt nisi. Voluptatibus sunt nostrum sint illum rerum
-        earum maxime magnam! Incidunt error non consequatur in? Quo doloribus
-        necessitatibus quisquam. Quae eveniet sunt qui aliquid quasi incidunt
-        alias dolorem voluptate est iste harum pariatur ducimus itaque odio
-        neque, fugiat maxime nobis? Iure maxime ea deserunt vitae, commodi
-        inventore ratione voluptatum. Dicta, doloremque non recusandae ipsum
-        architecto nisi facere amet ut iste! Consequuntur nemo atque distinctio
-        officia aspernatur in, ad dolore repellat. Rem, omnis, illo facere
-        soluta provident voluptatibus voluptate dolor corrupti aperiam eius a!
-        Quisquam consequatur corrupti cumque amet maiores corporis possimus iste
-        pariatur est officia, veritatis ullam. Debitis dolores, deleniti
-        inventore veritatis labore error similique expedita et illo id
-        repellendus iure aliquam optio vel eos repudiandae, dolorum nam quod?
-        Aut dicta rem, consectetur blanditiis fugiat quod alias iusto. Ex
-        eveniet repellendus ducimus, in ratione quam ipsum cum. Necessitatibus
-        quod labore facere nobis hic asperiores, repellendus quasi voluptate
-        doloribus debitis delectus, maxime repellat suscipit. Fugit odio
-        deserunt quam sequi. Iusto quidem vel voluptatum enim cumque dolores
-        accusantium dignissimos tempore rem aliquam molestiae sed quaerat, nihil
-        ipsam provident? Quaerat itaque vero consequuntur facere.
-      </p>
+    <div className="bg-[#070b14] text-white min-h-screen font-sans selection:bg-emerald-500 selection:text-black">
+      {/* HERO SECTION */}
+      <section className="max-w-7xl mx-auto px-6 pt-20 pb-24 text-center lg:text-left lg:flex lg:items-center lg:justify-between gap-12">
+        <div className="lg:w-1/2 space-y-6">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-xs font-medium tracking-wide">
+            <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+            V2.0 EXCHANGE LIVE • 0% MAKER FEES
+          </div>
+
+          <h1 className="text-4xl sm:text-6xl font-extrabold tracking-tight leading-tight">
+            Trade Digital Assets with{" "}
+            <span className="text-emerald-400">Institutional Speed.</span>
+          </h1>
+
+          <p className="text-gray-400 text-lg max-w-xl mx-auto lg:mx-0">
+            Buy, sell, and stake top cryptocurrencies on BIGSTAN-XCHANGE. Built
+            for serious traders with bank-grade security and instant settlement.
+          </p>
+
+          <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start pt-2">
+            <button className="px-8 py-4 rounded-lg bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold transition shadow-lg shadow-emerald-500/20 cursor-pointer">
+              Start Trading Now
+            </button>
+            <button className="px-8 py-4 rounded-lg bg-slate-800/80 hover:bg-slate-800 border border-slate-700 text-white font-semibold transition cursor-pointer">
+              Explore Markets
+            </button>
+          </div>
+        </div>
+
+        {/* HERO LIVE MARKET CARD */}
+        <div className="lg:w-5/12 mt-12 lg:mt-0 bg-[#0d1322] border border-slate-800/80 rounded-2xl p-6 shadow-2xl">
+          <div className="flex items-center justify-between pb-4 border-b border-slate-800">
+            <span className="text-sm font-semibold text-gray-300">
+              Live Market Overview
+            </span>
+            <span className="text-xs text-emerald-400 font-medium">
+              24h Change
+            </span>
+          </div>
+
+          <div className="divide-y divide-slate-800/60">
+            {markets.map((coin) => (
+              <div
+                key={coin.symbol}
+                className="py-4 flex items-center justify-between hover:bg-slate-800/30 px-2 rounded-lg transition"
+              >
+                <div className="flex items-center gap-3">
+                  <div className="w-9 h-9 rounded-full bg-emerald-500/15 border border-emerald-500/30 flex items-center justify-center text-emerald-400 font-bold text-xs">
+                    {coin.symbol}
+                  </div>
+                  <div className="text-left">
+                    <p className="font-semibold text-sm">{coin.name}</p>
+                    <p className="text-xs text-gray-500">{coin.symbol}/USDT</p>
+                  </div>
+                </div>
+
+                <div className="text-right">
+                  <p className="font-mono font-semibold text-sm">
+                    {coin.price}
+                  </p>
+                  <p
+                    className={`text-xs font-medium ${
+                      coin.positive ? "text-emerald-400" : "text-rose-400"
+                    }`}
+                  >
+                    {coin.change}
+                  </p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* STATS BAR */}
+      <section className="border-y border-slate-800/80 bg-[#0a0f1c]">
+        <div className="max-w-7xl mx-auto px-6 py-10 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+          <div>
+            <p className="text-3xl font-extrabold text-white">$4.2B+</p>
+            <p className="text-xs uppercase tracking-wider text-gray-400 mt-1">
+              24h Trading Volume
+            </p>
+          </div>
+          <div>
+            <p className="text-3xl font-extrabold text-emerald-400">150+</p>
+            <p className="text-xs uppercase tracking-wider text-gray-400 mt-1">
+              Listed Assets
+            </p>
+          </div>
+          <div>
+            <p className="text-3xl font-extrabold text-white">&lt; 5ms</p>
+            <p className="text-xs uppercase tracking-wider text-gray-400 mt-1">
+              Order Latency
+            </p>
+          </div>
+          <div>
+            <p className="text-3xl font-extrabold text-emerald-400">99.99%</p>
+            <p className="text-xs uppercase tracking-wider text-gray-400 mt-1">
+              Platform Uptime
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* FEATURES GRID */}
+      <section className="max-w-7xl mx-auto px-6 py-24">
+        <div className="text-center max-w-2xl mx-auto mb-16 space-y-3">
+          <h2 className="text-3xl sm:text-4xl font-bold">
+            Built for Next-Gen Crypto Trading
+          </h2>
+          <p className="text-gray-400">
+            Everything you need to analyze, execute, and secure your digital
+            portfolio in one unified platform.
+          </p>
+        </div>
+
+        <div className="grid md:grid-cols-3 gap-8">
+          {features.map((feature, index) => (
+            <div
+              key={index}
+              className="bg-[#0d1322] border border-slate-800 hover:border-emerald-500/40 rounded-2xl p-8 transition duration-300"
+            >
+              <div className="w-10 h-10 rounded-lg bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-400 font-bold mb-6">
+                0{index + 1}
+              </div>
+              <h3 className="text-xl font-bold mb-3">{feature.title}</h3>
+              <p className="text-gray-400 text-sm leading-relaxed">
+                {feature.description}
+              </p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* BOTTOM CTA BANNER */}
+      <section className="max-w-7xl mx-auto px-6 pb-24">
+        <div className="bg-gradient-to-r from-emerald-950/60 via-[#0d1322] to-[#0d1322] border border-emerald-500/20 rounded-3xl p-10 sm:p-14 flex flex-col md:flex-row items-center justify-between gap-8">
+          <div className="space-y-3 text-center md:text-left">
+            <h2 className="text-2xl sm:text-3xl font-bold">
+              Ready to launch your portfolio?
+            </h2>
+            <p className="text-gray-400 max-w-lg">
+              Create your free BIGSTAN-XCHANGE account in under two minutes and
+              start trading with instant deposits.
+            </p>
+          </div>
+          <button className="px-8 py-4 rounded-lg bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold whitespace-nowrap transition cursor-pointer">
+            Create Free Account
+          </button>
+        </div>
+      </section>
     </div>
   );
 };

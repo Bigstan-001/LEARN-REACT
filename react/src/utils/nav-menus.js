@@ -4,11 +4,11 @@ export const menuTabs = [
     link: "/",
   },
   {
-    label: "Shop",
-    link: "/shop",
+    label: "Trade",
+    link: "/trade",
   },
   {
-    label: "New stand",
+    label: "Newstand",
     link: "/news-tand",
   },
   {
